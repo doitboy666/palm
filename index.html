@@ -228,6 +228,14 @@ const PROMO_END = "30.11", PRICE = 990, OLD = 9990, SITE = "https://www.mushel.a
 const WA_SUPPORT = "77784714585";
 const $ = (s, r = document) => r.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const SRC = (() => { // first-touch source: ?src=… in links (th-c = Threads comment, th-p = Threads post, inv = from someone's invitation) or referrer
+  try { const q = new URLSearchParams(location.search).get("src"); if (q) { localStorage.setItem("toi_src", q); return q; }
+    const saved = localStorage.getItem("toi_src"); if (saved) return saved; } catch {}
+  const r = document.referrer && new URL(document.referrer).hostname.replace(/^www\./, "");
+  return !r || r === location.hostname.replace(/^www\./, "") ? "direct" : /threads/.test(r) ? "threads" : /instagram/.test(r) ? "ig" : /google/.test(r) ? "google" : /yandex/.test(r) ? "yandex" : r.split(".").slice(-2).join(".");
+})();
+const hitDone = {};
+function hit(e, once = true) { if (once && hitDone[e]) return; hitDone[e] = 1; try { fetch(API + "/hit", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ e, src: SRC }), keepalive: true }).catch(() => {}); } catch {} }
 const store = { get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d } catch { return d } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)) } catch {} } };
 
 /* ---------- invitation content ---------- */
@@ -347,7 +355,7 @@ function invHTML(d, { box = false, draft = false, guest = "" } = {}) {
    ${d.phone ? `<section class="alt rv rsvp">${grain}<h3>${l.rsvp}</h3><input id="gname" placeholder="${l.your}" autocomplete="name" value="${esc(guest)}">
     <div class="two"><button class="ibtn" data-rsvp="1">${l.yes}</button><button class="ibtn line" data-rsvp="0">${l.no}</button></div></section>` : ""}
    <section class="rv" style="padding-bottom:20px">${grain}${roseSvg("c", dark)}<div class="names foil" style="font-size:44px">${l.wait}</div></section>
-   <div class="made"><a href="${SITE}" target="_blank" rel="noopener">mushel.asia</a> — ${l.made}</div>
+   <div class="made"><a href="${SITE}?src=inv" target="_blank" rel="noopener">mushel.asia</a> — ${l.made}</div>
    ${d.music ? `<button class="mus" id="mus" aria-label="music"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg></button><audio id="aud" src="music/${esc(d.music)}.mp3" loop preload="none"></audio>` : ""}
   </div>`;
 }
@@ -405,6 +413,7 @@ async function viewer(id, guest) {
   document.querySelector('meta[name="theme-color"]').content = bg; document.body.style.background = bg;
   app.innerHTML = invHTML(d, { draft: !paid, guest });
   wireInv(app, d);
+  hit(id.startsWith("demo:") ? "demo" : "inv_open");
 }
 
 /* ---------- builder ---------- */
@@ -504,7 +513,7 @@ function builder() {
   <footer><div class="wrap">ИП Doitboy · ИИН 950212350353 · ${T("Астана қ., Бараев к-сі, 18/1-243", "г. Астана, ул. Бараева, 18/1-243")} · <a href="https://wa.me/${WA_SUPPORT}">+7 778 471 45 85</a><br>
    <a href="oplata.html">${T("Қызмет және төлем", "Услуги и оплата")}</a> · <a href="oferta.html">${T("Оферта", "Оферта")}</a> · <a href="privacy.html">${T("Құпиялылық", "Конфиденциальность")}</a></div></footer>`;
 
-  document.querySelectorAll("[data-k]").forEach((el) => { el.value = D[el.dataset.k] ?? ""; el.oninput = () => { D[el.dataset.k] = el.value; saveDraft(); preview(); }; });
+  document.querySelectorAll("[data-k]").forEach((el) => { el.value = D[el.dataset.k] ?? ""; el.oninput = () => { D[el.dataset.k] = el.value; saveDraft(); preview(); hit("edit"); }; });
   document.querySelectorAll("[data-type]").forEach((b) => b.onclick = () => { D.type = b.dataset.type; saveDraft(); builder(); $("#make").scrollIntoView(); });
   document.querySelectorAll(".th[data-theme]").forEach((b) => b.onclick = () => { D.theme = b.dataset.theme; saveDraft(); document.querySelectorAll(".th[data-theme]").forEach((x) => x.setAttribute("aria-pressed", x === b)); preview(); });
   $("#ui").onclick = () => { UI = UI === "kz" ? "ru" : "kz"; store.set("toi_ui", UI); builder(); };
@@ -554,11 +563,13 @@ async function save() {
 const link = (to) => SITE + "?i=" + MINE.id + (to ? "&to=" + encodeURIComponent(to) : "");
 let poll;
 async function buy() {
+  hit("buy_click");
   if (!check()) return; const b = $("#buy"); b.disabled = true; $("#err").textContent = "";
   try {
     await persist();
     const r = await fetch(API + "/pay", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ code: "TO-" + MINE.id.toUpperCase() }) });
     const inv = await r.json(); if (!r.ok || !inv.url) throw new Error("pay");
+    hit("pay_qr");
     payModal(inv);
   } catch (e) { $("#err").textContent = e.message === "big" ? T("Фото тым үлкен, басқасын таңдаңыз", "Фото слишком большое, выберите другое") : T("Қате, қайталап көріңіз немесе WhatsApp-қа жазыңыз", "Ошибка, попробуйте ещё раз или напишите в WhatsApp"); }
   b.disabled = false;
@@ -575,7 +586,7 @@ function payModal(inv) {
   poll = setInterval(async () => {
     if (++n > 225) { clearInterval(poll); $("#pst", m).textContent = T("Уақыт бітті. Төлеген болсаңыз, WhatsApp-қа жазыңыз.", "Время вышло. Если оплатили — напишите в WhatsApp."); return; }
     try { const s = await (await fetch(API + "/status?id=" + inv.id)).json();
-      if (s.paid) { clearInterval(poll); MINE.paid = true; store.set("toi_mine", MINE); m.remove(); builder(); doneModal(); } } catch {}
+      if (s.paid) { hit("paid"); clearInterval(poll); MINE.paid = true; store.set("toi_mine", MINE); m.remove(); builder(); doneModal(); } } catch {}
   }, 4000);
 }
 function doneModal() {
@@ -600,8 +611,15 @@ function doneModal() {
   const guest = (q.get("to") || "").slice(0, 40);
   if (q.get("i")) viewer(q.get("i").toLowerCase().replace(/[^a-z0-9]/g, "").slice(0, 6), guest);
   else if (q.get("demo")) viewer("demo:" + q.get("demo"), guest);
-  else builder();
+  else if (location.hash === "#stats") stats();
+  else { builder(); hit("visit"); }
 })();
+async function stats() { // owner view: www.mushel.asia/#stats
+  const d = await (await fetch(API + "/stats?days=30")).json(), ev = ["visit", "demo", "edit", "buy_click", "pay_qr", "paid", "inv_open"];
+  const rows = Object.entries(d).flatMap(([day, srcs]) => Object.entries(srcs).map(([src, c]) => `<tr><td>${day}</td><td>${esc(src)}</td>${ev.map((e) => `<td>${c[e] || ""}</td>`).join("")}</tr>`)).join("");
+  $("#app").innerHTML = `<div class="wrap" style="padding:24px 16px"><h2>Статистика mushel.asia</h2><p class="sub">visit — зашли на сайт · demo — смотрели пример · edit — начали заполнять · buy_click — нажали «Сілтеме алу» · pay_qr — открылся Kaspi QR · paid — оплатили · inv_open — гости открыли приглашения</p>
+   <div style="overflow:auto"><table style="border-collapse:collapse;width:100%;font-size:14px"><tr>${["день", "источник", ...ev].map((h) => `<th style="text-align:left;padding:6px;border-bottom:1px solid var(--ui-line)">${h}</th>`).join("")}</tr>${rows.replace(/<td>/g, '<td style="padding:6px;border-bottom:1px solid var(--ui-line)">')}</table></div></div>`;
+}
 </script>
 </body>
 </html>
