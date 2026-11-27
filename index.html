@@ -224,7 +224,7 @@ footer a{color:var(--ui-ink)}
 <script>
 "use strict";
 const API = "https://dedmoroz-pay.doitboy666.workers.dev"; // dedmoroz/worker: /inv storage + ApiPay Kaspi QR
-const PRICE = 2990, OLD = 7990, SITE = "https://www.mushel.asia/";
+const PRICE = 990, OLD = 9990, SITE = "https://www.mushel.asia/";
 const WA_SUPPORT = "77784714585";
 const $ = (s, r = document) => r.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -431,7 +431,7 @@ function builder() {
      <p class="lead">${T("Қонақ конвертті ашады — домбыра әуені ойнайды, есімдер алтынмен жазылған. Кері санақ, күнтізбе, 2GIS картасы, бағдарлама және әр қонаққа жеке сілтеме: «Құрметті Асқар аға!»",
        "Гость открывает конверт — звучит домбра, имена написаны золотом. Обратный отсчёт, календарь, карта 2GIS, программа и личная ссылка для каждого гостя: «Құрметті Асқар аға!»")}</p>
      <a class="btn main" href="#make">${T("Шақыру жасау", "Создать приглашение")}</a>
-     <div class="ticks"><span>${T("Тіркеусіз", "Без регистрации")}</span><span>${T("Kaspi арқылы төлем", "Оплата через Kaspi")}</span><span>${T("Қазақша және орысша", "На казахском и русском")}</span><span>${T("Кейін тегін өзгертесіз", "Правки бесплатно")}</span></div>
+     <div class="ticks"><span>${T(`Акция: ${PRICE} ₸ орнына ${OLD.toLocaleString("ru")} ₸`, `Акция: ${PRICE} ₸ вместо ${OLD.toLocaleString("ru")} ₸`)}</span><span>${T("Тіркеусіз", "Без регистрации")}</span><span>${T("Kaspi арқылы төлем", "Оплата через Kaspi")}</span><span>${T("Қазақша және орысша", "На казахском и русском")}</span><span>${T("Кейін тегін өзгертесіз", "Правки бесплатно")}</span></div>
      <div class="demos">${T("Үлгілер:", "Примеры:")} ${Object.entries(TYPES).map(([id, v]) => `<a href="?demo=${id}" target="_blank">${v[k]}</a>`).join(" · ")}</div>
     </div>
     <div class="phone"><iframe src="?demo=uylenu" title="demo" loading="lazy"></iframe></div>
@@ -481,7 +481,7 @@ function builder() {
       ${MINE && MINE.paid ? `<div style="font-size:15px">${T("Шақыруыңыз дайын ✓", "Ваше приглашение готово ✓")}</div>
         <button class="btn" id="save">${T("Өзгерістерді сақтау", "Сохранить изменения")}</button>
         <button class="btn" id="showLink" style="background:transparent;color:#F6EBD2;border:1px solid rgba(246,235,210,.4)">${T("Сілтемелер", "Ссылки")}</button>`
-      : `<div class="price">${PRICE.toLocaleString("ru")} ₸<s>${OLD.toLocaleString("ru")} ₸</s></div>
+      : `<div style="display:inline-block;background:#E9C77E;color:#1d160b;font:700 11px var(--sans);letter-spacing:.08em;padding:4px 10px;border-radius:99px;margin-bottom:10px">${T("АКЦИЯ", "АКЦИЯ")} −${Math.round((1 - PRICE / OLD) * 100)}%</div><div class="price">${PRICE.toLocaleString("ru")} ₸<s>${OLD.toLocaleString("ru")} ₸</s></div>
         <button class="btn" id="buy">${T("Сілтеме алу", "Получить ссылку")}</button>
         <small>${T("Kaspi арқылы бір реттік төлем. Сілтеме бірден ашылады, өзгерту тегін.", "Разовая оплата через Kaspi. Ссылка откроется сразу, правки бесплатно.")}</small>`}
       <p class="err" id="err" role="status"></p>
