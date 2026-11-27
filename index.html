@@ -235,7 +235,7 @@ const SRC = (() => { // first-touch source: ?src=… in links (th-c = Threads co
   return !r || r === location.hostname.replace(/^www\./, "") ? "direct" : /threads/.test(r) ? "threads" : /instagram/.test(r) ? "ig" : /google/.test(r) ? "google" : /yandex/.test(r) ? "yandex" : r.split(".").slice(-2).join(".");
 })();
 const hitDone = {};
-function hit(e, once = true) { if (once && hitDone[e]) return; hitDone[e] = 1; try { fetch(API + "/hit", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ e, src: SRC }), keepalive: true }).catch(() => {}); } catch {} }
+function hit(e, once = true) { if (window !== top || (once && hitDone[e])) return; // the hero demo iframe must not count hitDone[e] = 1; try { fetch(API + "/hit", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ e, src: SRC }), keepalive: true }).catch(() => {}); } catch {} }
 const store = { get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d } catch { return d } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)) } catch {} } };
 
 /* ---------- invitation content ---------- */
