@@ -1,0 +1,627 @@
+<!doctype html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Сізге тойға шақыру келді</title>
+<meta name="robots" content="noindex"><meta name="description" content="Үйлену тойы, қыз ұзату, сүндет той, тұсаукесер, мерейтойға әдемі электронды шақыру: конверт, домбыра әуені, кері санақ, карта, әр қонаққа жеке сілтеме. Электронное приглашение на той онлайн.">
+<meta property="og:title" content="Сізге тойға шақыру келді 🤍">
+<meta property="og:description" content="Конвертті ашыңыз · Откройте конверт">
+<meta property="og:image" content="https://www.mushel.asia/og_guest.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F4EEE3">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Noto+Serif+Display:ital,wght@1,300;1,400&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ui-bg:#F6F1E7;--ui-ink:#1F1A14;--ui-mute:#6E6455;--ui-line:#E2D7C3;--ui-card:#FFFDF8;--ui-acc:#123F37;--ui-gold:#B8893A;
+ --serif:"Cormorant Garamond",Georgia,serif;--script:"Noto Serif Display",Georgia,serif;--amp:"Great Vibes",cursive;--sans:Montserrat,system-ui,sans-serif;color-scheme:light}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ui-bg);color:var(--ui-ink);font:15px/1.55 var(--sans)}
+a{color:inherit}button,input,select,textarea{font:inherit;color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:600;font-variant-numeric:lining-nums;margin:0}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+/* ---------- builder chrome ---------- */
+.top{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+.logo{display:flex;gap:10px;align-items:center;font:italic 300 28px var(--script);text-decoration:none;line-height:1}
+.logo svg{width:34px;height:22px;color:var(--ui-gold)}
+.lang{border:1px solid var(--ui-line);background:var(--ui-card);border-radius:99px;padding:6px 14px;font-size:13px;font-weight:600;cursor:pointer}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:24px 0 56px}
+.hero h1{font-size:clamp(38px,6vw,64px);line-height:1.02;letter-spacing:-.01em}
+.hero h1 em{font-family:var(--script);font-weight:300;font-style:italic;color:var(--ui-gold)}
+.hero p.lead{font-size:17px;color:var(--ui-mute);max-width:520px;margin:18px 0 26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:14px;padding:15px 24px;font-weight:600;cursor:pointer;text-decoration:none;min-height:50px}
+.btn.main{background:var(--ui-acc);color:#F6EBD2}.btn.main:hover{background:#0b2d27}
+.btn.ghost{background:transparent;border:1px solid var(--ui-line)}
+.btn.kaspi{background:#F14635;color:#fff}
+.btn:disabled{opacity:.55;cursor:wait}
+.ticks{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:22px;color:var(--ui-mute);font-size:13px}
+.ticks span::before{content:"✦ ";color:var(--ui-gold)}
+.demos{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;font-size:13px}
+.demos a{color:var(--ui-acc);font-weight:600}
+.phone{width:min(340px,100%);margin:0 auto;aspect-ratio:9/18.5;border-radius:42px;background:#14110d;padding:10px;box-shadow:0 30px 60px -20px rgba(40,25,5,.45),0 0 0 1px #2a241c}
+.phone .screen{width:100%;height:100%;border-radius:33px;overflow:hidden auto;position:relative;scrollbar-width:none;background:#F4EEE3}
+.phone .screen::-webkit-scrollbar{display:none}
+.phone iframe{width:100%;height:100%;border:0;border-radius:33px;display:block}
+section.band{padding:56px 0;border-top:1px solid var(--ui-line)}
+section.band h2{font-size:clamp(30px,4vw,42px);margin-bottom:8px}
+.sub{color:var(--ui-mute);margin:0 0 26px}
+.steps3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.steps3 div{background:var(--ui-card);border:1px solid var(--ui-line);border-radius:18px;padding:20px}
+.steps3 b{font:italic 300 46px var(--script);color:var(--ui-gold);display:block;line-height:1}
+.builder{display:grid;grid-template-columns:1fr 360px;gap:36px;align-items:start}
+.builder .side{position:sticky;top:16px}
+.card{background:var(--ui-card);border:1px solid var(--ui-line);border-radius:20px;padding:20px;margin-bottom:14px}
+.card h3{font-size:22px;margin-bottom:12px;display:flex;gap:10px;align-items:baseline}
+.card h3 i{font-style:normal;font-family:var(--sans);font-size:12px;color:var(--ui-gold);font-weight:600}
+label{display:block;font-size:13px;font-weight:500;color:var(--ui-mute);margin:10px 0 0}
+input,select,textarea{display:block;width:100%;margin-top:5px;background:#fff;border:1px solid var(--ui-line);border-radius:12px;padding:12px 13px;font-size:16px;color:var(--ui-ink)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--ui-gold);outline-offset:1px;border-color:transparent}
+textarea{min-height:110px;resize:vertical;line-height:1.45}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--ui-line);background:#fff;border-radius:99px;padding:9px 15px;cursor:pointer;font-size:14px;font-weight:500}
+.chip[aria-pressed=true]{background:var(--ui-acc);border-color:var(--ui-acc);color:#F6EBD2}
+.themes{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.th{border:2px solid transparent;border-radius:14px;padding:0;cursor:pointer;background:none;text-align:center;font-size:12px;font-weight:600}
+.th span{display:flex;aspect-ratio:3/4;border-radius:11px;align-items:center;justify-content:center;overflow:hidden}
+.th span svg{width:78%;height:auto}
+.th[aria-pressed=true]{border-color:var(--ui-gold)}
+.th em{display:block;font-style:normal;padding:5px 0 2px}
+.hint{font-size:12px;color:var(--ui-mute);margin-top:6px}
+.paybar{background:var(--ui-acc);color:#F6EBD2;border-radius:20px;padding:20px}
+.paybar .price{font-family:var(--serif);font-size:40px;font-weight:700;line-height:1}
+.paybar .price s{font-size:20px;opacity:.55;margin-left:8px}
+.paybar .btn{width:100%;margin-top:14px;background:#E9C77E;color:#1d160b}
+.paybar small{display:block;opacity:.75;margin-top:10px;font-size:12px}
+.mob-prev{display:none}
+.feat{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.feat div{background:var(--ui-card);border:1px solid var(--ui-line);border-radius:16px;padding:16px;font-size:14px}
+.feat b{display:block;font-family:var(--serif);font-size:20px;margin-bottom:4px}
+.faq details{background:var(--ui-card);border:1px solid var(--ui-line);border-radius:14px;padding:14px 16px;margin-bottom:8px}
+.faq summary{cursor:pointer;font-weight:600}
+footer{padding:36px 0 60px;color:var(--ui-mute);font-size:12px;border-top:1px solid var(--ui-line)}
+footer a{color:var(--ui-ink)}
+.modal{position:fixed;inset:0;background:rgba(20,15,8,.6);display:flex;align-items:center;justify-content:center;padding:16px;z-index:50}
+.modal .box{background:var(--ui-card);border-radius:22px;padding:24px;max-width:420px;width:100%;max-height:92vh;overflow:auto;text-align:center}
+.modal h3{font-size:28px;margin-bottom:6px}
+.modal img.qr{width:220px;height:220px;margin:14px auto;display:block;border-radius:12px;border:1px solid var(--ui-line)}
+.modal .link{display:flex;gap:8px;margin:12px 0}.modal .link input{margin:0;font-size:14px}
+.modal .btn{width:100%;margin-top:8px}
+.modal hr{border:0;border-top:1px solid var(--ui-line);margin:18px 0 6px}
+.err{color:#b3261e;font-size:13px;min-height:1em}
+.paybar .err{color:#ffb4a8}
+.mprev{position:fixed;inset:0;background:#000;z-index:40;display:flex;flex-direction:column}
+.mprev .screen{flex:1;overflow:auto;position:relative}
+.mprev .close{position:absolute;top:10px;right:10px;z-index:9;background:rgba(0,0,0,.6);color:#fff;border:0;border-radius:99px;padding:10px 16px;font-weight:600}
+@media (max-width:900px){
+ .hero{grid-template-columns:1fr;gap:26px;padding-bottom:36px}
+ .builder{grid-template-columns:1fr}.builder .side{position:static}
+ .builder .side .phone{display:none}.mob-prev{display:flex;width:100%;margin-bottom:10px}
+ .steps3{grid-template-columns:1fr}.feat{grid-template-columns:1fr 1fr}
+}
+
+/* ---------- invitation ---------- */
+.inv{--bg:#F4EEE3;--bg2:#ECE3D2;--ink:#3A2E1F;--mute:#86765d;--rel:#F6F0E6;--hi:rgba(255,255,255,.95);--sh:rgba(120,88,40,.30);--gold:url(#gold);--btn:#3A2E1F;--btnink:#F7F1E6;
+ --seal:#8E2A2A;--sealhi:#b54a3f;--foil:linear-gradient(100deg,#6e4a12 0%,#a8782c 25%,#d9b265 42%,#9c6f26 60%,#6e4a12 80%,#a8782c 100%);
+ background:var(--bg);color:var(--ink);font-family:var(--serif);text-align:center;position:relative;min-height:100%;overflow:hidden}
+.inv[data-theme=altyn],.inv[data-theme=qyzyl],.inv[data-theme=kok]{--foil:linear-gradient(100deg,#b8893a 0%,#e6c47c 22%,#fff0c2 40%,#e0b866 58%,#b8893a 80%,#e6c47c 100%)}
+.inv[data-theme=altyn]{--bg:#0F3D35;--bg2:#0b302a;--ink:#F3E9D2;--mute:rgba(243,233,210,.7);--rel:#14493f;--hi:rgba(255,236,190,.16);--sh:rgba(0,0,0,.55);--btn:#E2BE72;--btnink:#18120a;--seal:#C9A04E;--sealhi:#f0d595}
+.inv[data-theme=qyzyl]{--bg:#5B1726;--bg2:#47101d;--ink:#F7E9DA;--mute:rgba(247,233,218,.72);--rel:#681c2d;--hi:rgba(255,220,200,.14);--sh:rgba(0,0,0,.55);--btn:#E3BD76;--btnink:#3b0c16;--seal:#C9A04E;--sealhi:#f0d595}
+.inv[data-theme=kok]{--bg:#11294A;--bg2:#0c203b;--ink:#F4EEDD;--mute:rgba(244,238,221,.72);--rel:#173358;--hi:rgba(220,235,255,.14);--sh:rgba(0,0,0,.55);--btn:#E6C27A;--btnink:#0f203a;--seal:#C9A04E;--sealhi:#f0d595}
+.inv[data-theme=gul]{--bg:#F6E7E1;--bg2:#F0DCD4;--ink:#4A2F2C;--mute:#946f68;--rel:#F9EEEA;--hi:rgba(255,255,255,.95);--sh:rgba(150,90,80,.28);--btn:#7A4A43;--btnink:#FBF1EC;--seal:#B9837A;--sealhi:#d9a79d}
+.inv .grain{position:absolute;inset:0;pointer-events:none;opacity:.35;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .42 0 0 0 0 .3 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.inv[data-theme=altyn] .grain,.inv[data-theme=qyzyl] .grain,.inv[data-theme=kok] .grain{mix-blend-mode:screen;opacity:.18}
+.inv section{position:relative;padding:48px 26px}
+/* relief = same-colour ornament lifted by light/shadow; gold = foil strokes */
+.inv .relief{color:var(--rel);filter:drop-shadow(-1px -1px 0 var(--hi)) drop-shadow(1.5px 2px 1.6px var(--sh))}
+.inv .relief use,.inv .relief path,.inv .relief circle{stroke:currentColor}
+.inv .goldline{color:#c9a04e}
+.inv .goldline *{stroke:var(--gold)}
+.inv .foil{background:var(--foil);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:foil 6s ease-in-out infinite alternate}
+@keyframes foil{to{background-position:100% 0}}
+.inv .cover{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:70px 24px}
+.inv.inbox .cover{min-height:640px}
+.inv .rose{position:absolute;width:230px;height:230px}
+.inv .rose.a{top:-70px;left:-80px}.inv .rose.b{bottom:-80px;right:-90px;width:260px;height:260px}
+.inv .rose.c{top:30%;right:-150px;width:210px;height:210px;opacity:.6}
+.inv .frame{position:absolute;inset:16px;border:1px solid color-mix(in srgb,#c9a04e 55%,transparent);border-radius:999px 999px 18px 18px;pointer-events:none}
+.inv .frame::after{content:"";position:absolute;inset:6px;border:1px solid color-mix(in srgb,#c9a04e 35%,transparent);border-radius:999px 999px 14px 14px}
+.inv .kicker{font-family:var(--sans);font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:var(--mute)}
+.inv .script{font-family:var(--script);font-style:italic;font-weight:300;line-height:1.15}
+.inv .title{font-size:32px;margin:10px 0 10px}
+.inv .names{font-size:clamp(44px,13vw,64px);line-height:1.08;margin:0;font-family:var(--script);font-style:italic;font-weight:300;padding:0 4px;overflow-wrap:anywhere}
+.inv .names .amp{display:block;font:400 .8em/1 var(--amp);margin:4px 0 0}
+.inv .horn{width:116px;margin:14px auto;display:block}
+.inv .cdate{font-size:22px;letter-spacing:.18em;font-variant-numeric:lining-nums;font-weight:600}
+.inv .photo{width:200px;height:250px;object-fit:cover;border-radius:999px 999px 16px 16px;border:1px solid #c9a04e;padding:6px;margin:0 auto 18px;display:block;background:var(--bg2)}
+.inv .greet h2{font:italic 300 32px var(--script);margin-bottom:14px}
+.inv .greet p{font-size:21px;line-height:1.5;margin:0 auto;max-width:440px;white-space:pre-line}
+.inv .guest{font-size:24px;font-weight:600;margin-bottom:10px}
+.inv .alt{background:var(--bg2)}
+.inv h3{font:italic 300 32px var(--script);margin-bottom:14px}
+.inv .cal{max-width:330px;margin:6px auto 0}
+.inv .cal .mh{font-size:24px;font-weight:600;margin-bottom:10px;font-variant-numeric:lining-nums}
+.inv .cal .g{display:grid;grid-template-columns:repeat(7,1fr);row-gap:6px;font-variant-numeric:lining-nums}
+.inv .cal .wd{font:600 10px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--mute);padding-bottom:6px}
+.inv .cal .d{font-size:19px;height:38px;display:flex;align-items:center;justify-content:center;position:relative}
+.inv .cal .d.on{color:var(--btnink);font-weight:700}
+.inv .cal .d.on svg{position:absolute;inset:-3px;width:calc(100% + 6px);height:calc(100% + 6px);z-index:0}
+.inv .cal .d.on span{position:relative;z-index:1}
+.inv .meta{font-family:var(--sans);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-top:14px}
+.inv .cd{display:flex;justify-content:center;gap:8px;margin-top:22px}
+.inv .cd div{border:1px solid color-mix(in srgb,#c9a04e 50%,transparent);border-radius:14px;padding:10px 4px 8px;min-width:68px;background:color-mix(in srgb,var(--bg) 70%,transparent)}
+.inv .cd b{display:block;font-size:32px;font-variant-numeric:lining-nums tabular-nums;line-height:1.1;font-weight:600}
+.inv .cd span{font:500 10px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+.inv .place{font-size:27px;font-weight:600}
+.inv .addr{font-size:19px;color:var(--mute);margin:4px 0 20px}
+.inv .ibtn{display:inline-flex;align-items:center;gap:8px;background:var(--btn);color:var(--btnink);border:0;border-radius:99px;padding:13px 26px;font:600 13px var(--sans);letter-spacing:.06em;text-decoration:none;cursor:pointer}
+.inv .ibtn.line{background:transparent;color:var(--ink);border:1px solid #c9a04e}
+.inv .prog{list-style:none;padding:0;margin:0 auto;max-width:340px;text-align:left;position:relative}
+.inv .prog::before{content:"";position:absolute;left:27px;top:12px;bottom:12px;border-left:1px dashed color-mix(in srgb,#c9a04e 70%,transparent)}
+.inv .prog li{display:flex;gap:16px;align-items:center;padding:9px 0;position:relative}
+.inv .prog .ic{flex:0 0 54px;height:54px;border-radius:99px;border:1px solid #c9a04e;background:var(--bg);display:flex;align-items:center;justify-content:center;color:#c9a04e}
+.inv .alt .prog .ic{background:var(--bg2)}
+.inv .prog .ic svg{width:26px;height:26px}
+.inv .prog b{display:block;font-size:24px;font-variant-numeric:lining-nums;line-height:1.1}
+.inv .prog span{font-size:18px;color:var(--mute)}
+.inv .hosts{font-size:25px;font-weight:600;white-space:pre-line}
+.inv .rsvp input{max-width:300px;margin:12px auto;text-align:center;background:transparent;border:1px solid color-mix(in srgb,#c9a04e 70%,transparent);color:var(--ink);border-radius:99px}
+.inv .rsvp input::placeholder{color:var(--mute)}
+.inv .rsvp .two{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.inv .made{padding:24px 20px 36px;font:500 12px var(--sans);color:var(--mute)}
+.inv .made a{color:inherit;font-weight:600}
+.inv .mus{position:fixed;right:14px;bottom:14px;z-index:6;width:48px;height:48px;border-radius:99px;border:1px solid #c9a04e;background:color-mix(in srgb,var(--bg) 80%,transparent);color:#c9a04e;cursor:pointer;backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:center}
+.inv.inbox .mus{position:absolute}
+.inv .mus.on svg{animation:spin 5s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.inv .wm{position:sticky;top:0;z-index:7;background:#b3261e;color:#fff;font:600 12px var(--sans);padding:8px}
+.inv canvas.dust{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.rv{opacity:0;transform:translateY(22px);transition:opacity 1s ease,transform 1s ease}.rv.in{opacity:1;transform:none}
+.inv.inbox .rv{opacity:1;transform:none}
+/* envelope */
+.env{position:fixed;inset:0;z-index:20;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;background:var(--bg);transition:opacity .9s ease .9s,visibility 0s 1.8s;overflow:hidden}
+.env.gone{opacity:0;visibility:hidden}
+.env .to{font-size:20px;color:var(--mute);max-width:320px}
+.env .to b{display:block;font:italic 300 36px/1.2 var(--script);color:var(--ink);margin-top:4px}
+.env .e{position:relative;width:min(84vw,340px);aspect-ratio:4/3;perspective:900px}
+.env .back{position:absolute;inset:0;background:var(--bg2);border-radius:8px;box-shadow:0 24px 40px -18px var(--sh),0 0 0 1px color-mix(in srgb,#c9a04e 30%,transparent)}
+.env .letter{position:absolute;left:7%;right:7%;top:8%;height:84%;background:var(--rel);border-radius:6px;box-shadow:0 2px 8px var(--sh);display:flex;align-items:flex-start;justify-content:center;padding-top:12%;transition:transform 1s cubic-bezier(.2,.8,.2,1) .55s}
+.env .letter .script{font-size:24px;color:var(--ink)}
+.env .front{position:absolute;inset:0;background:var(--bg2);clip-path:polygon(0 34%,50% 70%,100% 34%,100% 100%,0 100%);border-radius:0 0 8px 8px;filter:drop-shadow(0 -1px 0 var(--hi))}
+.env .front::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,color-mix(in srgb,var(--sh) 40%,transparent))}
+.env .flap{position:absolute;left:0;right:0;top:0;height:72%;background:var(--bg2);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .8s cubic-bezier(.5,0,.3,1);z-index:3;filter:drop-shadow(0 2px 2px var(--sh))}
+.env .flap::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,color-mix(in srgb,var(--hi) 50%,transparent),transparent 70%)}
+.env .seal{position:absolute;left:50%;top:72%;width:78px;height:78px;margin:-39px 0 0 -39px;border-radius:50%;z-index:4;border:0;cursor:pointer;
+ background:radial-gradient(circle at 35% 30%,var(--sealhi),var(--seal) 60%,color-mix(in srgb,var(--seal) 70%,#000));box-shadow:0 6px 14px rgba(0,0,0,.35),inset 0 -3px 6px rgba(0,0,0,.25),inset 0 2px 3px rgba(255,255,255,.25);
+ display:flex;align-items:center;justify-content:center;color:rgba(255,240,220,.85);transition:transform .4s,opacity .4s;animation:beat 2.2s ease-in-out infinite}
+.env .seal svg{width:46px;height:46px}
+@keyframes beat{50%{transform:scale(1.06)}}
+.env .tap{font:600 12px var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
+.env.open .seal{transform:scale(.3);opacity:0;animation:none}
+.env.open .flap{transform:rotateX(180deg);z-index:1}
+.env.open .letter{transform:translateY(-62%)}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.inv .foil,.env .seal,.inv .mus.on svg{animation:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <defs>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8a5f1c"/><stop offset=".35" stop-color="#e8c77c"/><stop offset=".5" stop-color="#fbeab5"/><stop offset=".68" stop-color="#c39443"/><stop offset="1" stop-color="#8a5f1c"/></linearGradient>
+  <!-- қошқар мүйіз (ram horn), 100×60 -->
+  <symbol id="horn" viewBox="0 0 100 60"><g fill="none" stroke-width="2.6" stroke-linecap="round">
+   <path d="M50 58V31C50 16 62 6 75 6c13 0 21 9 21 21 0 11-9 18-17 18-8 0-13-6-13-12 0-6 5-10 10-10 4 0 7 3 7 7"/>
+   <path d="M50 31C50 16 38 6 25 6 12 6 4 15 4 27c0 11 9 18 17 18 8 0 13-6 13-12 0-6-5-10-10-10-4 0-7 3-7 7"/>
+   <path d="M50 30c-4-7-4-15 0-22 4 7 4 15 0 22z"/><path d="M42 58h16"/></g></symbol>
+  <!-- rosette: 8 horns around a ring (Pinterest-style embossed медальон) -->
+  <symbol id="rose" viewBox="-100 -100 200 200"><g fill="none" stroke-width="3" stroke-linecap="round">
+   <circle r="96"/><circle r="88" stroke-width="1.6"/><circle r="40"/><circle r="33" stroke-width="1.6"/>
+   <g id="ring8"><use href="#horn" x="-26" y="-86" width="52" height="31"/><use href="#horn" x="-26" y="-86" width="52" height="31" transform="rotate(45)"/><use href="#horn" x="-26" y="-86" width="52" height="31" transform="rotate(90)"/><use href="#horn" x="-26" y="-86" width="52" height="31" transform="rotate(135)"/><use href="#horn" x="-26" y="-86" width="52" height="31" transform="rotate(180)"/><use href="#horn" x="-26" y="-86" width="52" height="31" transform="rotate(225)"/><use href="#horn" x="-26" y="-86" width="52" height="31" transform="rotate(270)"/><use href="#horn" x="-26" y="-86" width="52" height="31" transform="rotate(315)"/></g>
+   <use href="#horn" x="-14" y="-30" width="28" height="17"/><use href="#horn" x="-14" y="-30" width="28" height="17" transform="rotate(90)"/><use href="#horn" x="-14" y="-30" width="28" height="17" transform="rotate(180)"/><use href="#horn" x="-14" y="-30" width="28" height="17" transform="rotate(270)"/>
+   <circle r="5" stroke-width="2"/></g></symbol>
+  <!-- шаңырақ for the wax seal -->
+  <symbol id="shan" viewBox="-50 -50 100 100"><g fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"><circle r="40"/><circle r="30" stroke-width="3"/><path d="M-28-10h56M-28 10h56M-10-28v56M10-28v56" stroke-width="4"/></g></symbol>
+  <symbol id="heart" viewBox="0 0 40 40"><path d="M20 35C8 26 3 19 3 12.5 3 7.8 6.8 4 11.4 4c3.6 0 6.6 2 8.6 5 2-3 5-5 8.6-5C33.2 4 37 7.8 37 12.5 37 19 32 26 20 35z" fill="url(#gold)"/></symbol>
+ </defs>
+</svg>
+<div id="app"></div>
+<script>
+"use strict";
+const API = "https://dedmoroz-pay.doitboy666.workers.dev"; // dedmoroz/worker: /inv storage + ApiPay Kaspi QR
+const PROMO_END = "30.11", PRICE = 990, OLD = 9990, SITE = "https://www.mushel.asia/";
+const WA_SUPPORT = "77784714585";
+const $ = (s, r = document) => r.querySelector(s);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const SRC = (() => { // first-touch source: ?src=… in links (th-c = Threads comment, th-p = Threads post, inv = from someone's invitation) or referrer
+  try { const q = new URLSearchParams(location.search).get("src"); if (q) { localStorage.setItem("toi_src", q); return q; }
+    const saved = localStorage.getItem("toi_src"); if (saved) return saved; } catch {}
+  const r = document.referrer && new URL(document.referrer).hostname.replace(/^www\./, "");
+  return !r || r === location.hostname.replace(/^www\./, "") ? "direct" : /threads/.test(r) ? "threads" : /instagram/.test(r) ? "ig" : /google/.test(r) ? "google" : /yandex/.test(r) ? "yandex" : r.split(".").slice(-2).join(".");
+})();
+const hitDone = {};
+function hit(e, once = true) { if (window !== top || (once && hitDone[e])) return; // the hero demo iframe must not count hitDone[e] = 1; try { fetch(API + "/hit", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ e, src: SRC }), keepalive: true }).catch(() => {}); } catch {} }
+const store = { get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d } catch { return d } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)) } catch {} } };
+
+/* ---------- invitation content ---------- */
+const TYPES = {
+  uylenu: { kz: "Үйлену тойы", ru: "Свадьба", two: true },
+  qyz:    { kz: "Қыз ұзату",   ru: "Кыз узату" },
+  sundet: { kz: "Сүндет той",  ru: "Сундет той" },
+  tusau:  { kz: "Тұсаукесер",  ru: "Тусау кесер" },
+  besik:  { kz: "Бесік той",   ru: "Бесик той" },
+  merey:  { kz: "Мерейтой",    ru: "Юбилей", age: true },
+};
+// greeting drafts (need native proofreading); {A} {B} names, {age}
+const GREET = {
+  kz: {
+    uylenu: "Балаларымыз {A} мен {B} шаңырақ көтеріп отыр. Осы қуанышты сәтті бізбен бірге бөлісуге, салтанатты ақ дастарханымыздың қадірлі қонағы болуға шақырамыз!",
+    qyz: "Аяулы қызымыз {A} ұзатылғалы отыр. Ақ батаңызды беріп, салтанатты ақ дастарханымыздың қадірлі қонағы болуға шақырамыз!",
+    sundet: "Ұлымыз {A} азамат атанғалы отыр! Сүндет тойына арналған салтанатты ақ дастарханымыздың қадірлі қонағы болуға шақырамыз!",
+    tusau: "Балапанымыз {A} алғашқы қадамын басқалы отыр! Тұсаукесер тойымызға келіп, ақ батаңызды беруге шақырамыз!",
+    besik: "Шаңырағымызда шаттық — балапанымыз {A} бесікке бөленгелі отыр! Бесік тойымыздың қадірлі қонағы болуға шақырамыз!",
+    merey: "{A} {age} жасқа толып отыр! Осы мерейлі күнді бізбен бірге тойлап, салтанатты ақ дастарханымыздың қадірлі қонағы болуға шақырамыз!",
+  },
+  ru: {
+    uylenu: "Наши дети {A} и {B} создают новую семью. Приглашаем вас разделить с нами эту радость и стать почётными гостями нашего праздничного дастархана!",
+    qyz: "Наша любимая дочь {A} выходит замуж. Приглашаем вас дать ей своё благословение и стать почётными гостями нашего праздника!",
+    sundet: "Наш сын {A} становится джигитом! Приглашаем вас на сундет той — будьте почётными гостями нашего дастархана!",
+    tusau: "Наш малыш {A} делает первые шаги! Приглашаем вас на тусау кесер — разделить с нами радость и дать благословение!",
+    besik: "В нашем доме радость — {A} впервые ложится в бесик! Приглашаем вас на бесик той!",
+    merey: "{A} исполняется {age}! Приглашаем вас отметить с нами этот юбилей и стать почётными гостями нашего праздника!",
+  },
+};
+const L = {
+  kz: { dear: "Құрметті қонақтар!", to: "Құрметті", got: "Сізге тойға шақыру келді", tap: "Ашу үшін басыңыз", inv: "Шақыру", when: "Той салтанаты", left: "Тойға дейін", d: "күн", h: "сағат", m: "минут", s: "секунд",
+        where: "Мекенжай", map: "Картадан ашу", prog: "Бағдарлама", hosts: "Той иелері", rsvp: "Келетініңізді растаңыз", your: "Аты-жөніңіз", yes: "Келемін", no: "Келе алмаймын",
+        wait: "Сізді күтеміз!", time: "Басталуы", made: "осындай шақыруды 5 минутта жасаңыз", draft: "ҮЛГІ — шақыру әлі төленбеген",
+        msgYes: (n, t) => `Сәлеметсіз бе! Мен, ${n}, «${t}» тойыңызға келемін. Шақырғаныңызға рахмет!`, msgNo: (n, t) => `Сәлеметсіз бе! Мен, ${n}, «${t}» тойыңызға келе алмаймын, кешіріңіз. Тойларыңыз құтты болсын!`,
+        wd: ["жексенбі", "дүйсенбі", "сейсенбі", "сәрсенбі", "бейсенбі", "жұма", "сенбі"], wd2: ["Дс", "Сс", "Ср", "Бс", "Жм", "Сн", "Жс"],
+        mo: ["қаңтар", "ақпан", "наурыз", "сәуір", "мамыр", "маусым", "шілде", "тамыз", "қыркүйек", "қазан", "қараша", "желтоқсан"],
+        mn: ["Қаңтар", "Ақпан", "Наурыз", "Сәуір", "Мамыр", "Маусым", "Шілде", "Тамыз", "Қыркүйек", "Қазан", "Қараша", "Желтоқсан"] },
+  ru: { dear: "Дорогие гости!", to: "Дорогой гость", got: "Вам пришло приглашение на той", tap: "Нажмите, чтобы открыть", inv: "Приглашение", when: "Торжество состоится", left: "До торжества", d: "дней", h: "часов", m: "минут", s: "секунд",
+        where: "Адрес", map: "Открыть на карте", prog: "Программа", hosts: "С уважением", rsvp: "Подтвердите присутствие", your: "Ваше имя", yes: "Приду", no: "Не смогу",
+        wait: "Ждём вас!", time: "Начало", made: "создайте такое приглашение за 5 минут", draft: "ОБРАЗЕЦ — приглашение ещё не оплачено",
+        msgYes: (n, t) => `Здравствуйте! Это ${n}, я приду на ${t}. Спасибо за приглашение!`, msgNo: (n, t) => `Здравствуйте! Это ${n}, к сожалению, не смогу прийти на ${t}. Поздравляю!`,
+        wd: ["воскресенье", "понедельник", "вторник", "среда", "четверг", "пятница", "суббота"], wd2: ["Пн", "Вт", "Ср", "Чт", "Пт", "Сб", "Вс"],
+        mo: ["января", "февраля", "марта", "апреля", "мая", "июня", "июля", "августа", "сентября", "октября", "ноября", "декабря"],
+        mn: ["Январь", "Февраль", "Март", "Апрель", "Май", "Июнь", "Июль", "Август", "Сентябрь", "Октябрь", "Ноябрь", "Декабрь"] },
+};
+const THEMES = { aq: { kz: "Ақ ою", ru: "Белый ою", c: "#F4EEE3", r: "#F6F0E6" }, altyn: { kz: "Алтын", ru: "Изумруд", c: "#0F3D35", r: "#14493f" },
+  qyzyl: { kz: "Қызыл", ru: "Бордо", c: "#5B1726", r: "#681c2d" }, kok: { kz: "Көк аспан", ru: "Ночь", c: "#11294A", r: "#173358" }, gul: { kz: "Гүл", ru: "Пудра", c: "#F6E7E1", r: "#F9EEEA" } };
+const DARK = { altyn: 1, qyzyl: 1, kok: 1 };
+// Pixabay Content License (free commercial use, no attribution), tracks without Content ID; sources in toi/music/stock/SOURCES.txt
+const MUSIC = { s1: { kz: "Виолончель мен скрипка", ru: "Виолончель и скрипка" }, s2: { kz: "Көл жағасы — скрипка", ru: "У озера — скрипка" },
+  s3: { kz: "Салтанатты ішекті", ru: "Торжественные струнные" }, s4: { kz: "Фортепиано мен виолончель", ru: "Фортепиано и виолончель" }, s5: { kz: "Нәзік скрипка", ru: "Нежная скрипка" } };
+// programme icons by keyword (KZ+RU)
+const ICONS = {
+  guests: '<path d="M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM2 21v-1a6 6 0 0 1 12 0v1M17 11a3 3 0 1 0 0-6M22 21v-1a5 5 0 0 0-4-4.9"/>',
+  rings: '<circle cx="9" cy="14" r="6"/><circle cx="15" cy="14" r="6"/><path d="M10 4l2-2 2 2"/>',
+  veil: '<path d="M12 3c-4 0-6 3-6 7v11h12V10c0-4-2-7-6-7zM9 11h6"/>',
+  music: '<path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/>',
+  cake: '<path d="M4 21h16v-8H4zM4 16c2 1.5 4 1.5 6 0s4-1.5 6 0 4 1.5 4 0M12 13V8M12 5v.01"/>',
+  dish: '<path d="M3 15h18M5 15a7 7 0 0 1 14 0M12 8V6M2 18h20"/>',
+  star: '<path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.2l7.1-.6z"/>',
+};
+const iconFor = (s) => { const t = s.toLowerCase();
+  return /қарсы|қонақ|встреч|сбор|гост/.test(t) ? "guests" : /неке|некe|бата|регистр|ЗАГС|кольц|салтанат|торжеств/.test(t) ? "rings" : /беташар|бет ашар/.test(t) ? "veil"
+   : /би|ән|музык|танц|шоу|концерт/.test(t) ? "music" : /торт|cake/.test(t) ? "cake" : /ас|дастархан|ужин|банкет|тамақ/.test(t) ? "dish" : "star"; };
+
+const SAMPLE = { type: "uylenu", theme: "aq", lang: "kz", n1: "Нұрлан", n2: "Айгерім", age: "", date: nextSat(), time: "18:00",
+  place: "«Думан» мейрамханасы", addr: "Астана, Қабанбай батыр даңғ., 11", map: "", hosts: "Ахметовтар әулеті", text: "",
+  prog: "18:00 — Қонақтарды қарсы алу\n19:00 — Салтанатты бөлім\n20:30 — Беташар\n22:30 — Той торты", phone: "", music: "s1", photo: "" };
+function nextSat() { const d = new Date(); d.setDate(d.getDate() + 60 + ((6 - d.getDay() + 7) % 7)); return d.toISOString().slice(0, 10); }
+
+const hornSvg = (cls = "horn goldline") => `<svg class="${cls}" viewBox="0 0 100 60" aria-hidden="true"><use href="#horn"/></svg>`;
+const roseSvg = (cls, dark) => `<svg class="rose ${cls} ${dark ? "goldline" : "relief"}" viewBox="0 0 200 200" aria-hidden="true" style="${dark ? "opacity:.5" : ""}"><use href="#rose"/></svg>`;
+const greetText = (d) => (d.text && d.text.trim()) || GREET[d.lang][d.type].replace("{A}", d.n1 || "…").replace("{B}", d.n2 || "…").replace("{age}", d.age || "…");
+const titleOf = (d) => TYPES[d.type][d.lang];
+const namesHTML = (d) => TYPES[d.type].two ? `${esc(d.n1 || "…")}<span class="amp">&amp;</span>${esc(d.n2 || "…")}` : esc(d.n1 || "…");
+const when = (d) => new Date(`${d.date || "2030-01-01"}T${d.time || "18:00"}:00`);
+function mapUrl(d) { if (/^https?:\/\//.test(d.map || "")) return d.map; return "https://2gis.kz/search/" + encodeURIComponent([d.addr, d.place].filter(Boolean).join(" ")); }
+
+function calHTML(d) {
+  const l = L[d.lang], dt = when(d), y = dt.getFullYear(), m = dt.getMonth(), first = (new Date(y, m, 1).getDay() + 6) % 7, days = new Date(y, m + 1, 0).getDate();
+  let g = l.wd2.map((w) => `<div class="wd">${w}</div>`).join("") + "<div></div>".repeat(first);
+  for (let i = 1; i <= days; i++) g += i === dt.getDate() ? `<div class="d on"><svg viewBox="0 0 40 40"><use href="#heart"/></svg><span>${i}</span></div>` : `<div class="d">${i}</div>`;
+  return `<div class="cal"><div class="mh">${l.mn[m]} ${y}</div><div class="g">${g}</div></div>`;
+}
+
+function invHTML(d, { box = false, draft = false, guest = "" } = {}) {
+  const l = L[d.lang], dt = when(d), dark = !!DARK[d.theme], p2 = (n) => String(n).padStart(2, "0");
+  const prog = (d.prog || "").split("\n").map((s) => s.trim()).filter(Boolean).map((s) => { const m = s.match(/^(\d{1,2}[:.]\d{2})\s*[—–-]?\s*(.*)$/), txt = m ? m[2] : s;
+    return `<li><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${ICONS[iconFor(txt)]}</svg></div><div>${m ? `<b>${esc(m[1])}</b>` : ""}<span>${esc(txt)}</span></div></li>`; }).join("");
+  const grain = `<div class="grain"></div>`;
+  return `<div class="inv${box ? " inbox" : ""}" data-theme="${esc(d.theme)}">
+   ${draft ? `<div class="wm">${l.draft}</div>` : ""}
+   ${box ? "" : `<div class="env" id="env">${grain}${roseSvg("a", dark)}${roseSvg("b", dark)}
+     <div class="to">${guest ? `${l.to}<b>${esc(guest)}</b>` : `<b>${l.got}</b>`}</div>
+     <div class="e"><div class="back"></div><div class="letter"><div class="script">${esc(titleOf(d))}</div></div><div class="front"></div><div class="flap"></div>
+      <button class="seal" id="seal" aria-label="${l.tap}"><svg viewBox="0 0 100 100"><use href="#shan"/></svg></button></div>
+     <div class="tap">${l.tap}</div></div>`}
+   <section class="cover">${grain}${roseSvg("a", dark)}${roseSvg("b", dark)}<div class="frame"></div>${box ? "" : '<canvas class="dust"></canvas>'}
+    ${d.photo ? `<img class="photo" src="${esc(d.photo)}" alt="">` : ""}
+    <div class="kicker">${l.inv}</div>
+    <div class="title script">${esc(titleOf(d))}</div>
+    <h1 class="names foil">${namesHTML(d)}</h1>
+    ${hornSvg()}
+    <div class="cdate">${p2(dt.getDate())} · ${p2(dt.getMonth() + 1)} · ${dt.getFullYear()}</div>
+   </section>
+   <section class="greet rv">${grain}${roseSvg("c", dark)}${guest ? `<div class="guest">${l.to} ${esc(guest)}!</div>` : `<h2>${l.dear}</h2>`}<p>${esc(greetText(d))}</p>${hornSvg()}</section>
+   <section class="alt rv">${grain}<h3>${l.when}</h3>${calHTML(d)}
+    <div class="meta">${esc(l.wd[dt.getDay()])} · ${l.time} ${esc(d.time || "")}</div>
+    <div class="meta" style="margin-top:22px">${l.left}</div>
+    <div class="cd" data-cd="${dt.getTime()}"><div><b>0</b><span>${l.d}</span></div><div><b>0</b><span>${l.h}</span></div><div><b>0</b><span>${l.m}</span></div><div><b>0</b><span>${l.s}</span></div></div>
+   </section>
+   ${d.place || d.addr ? `<section class="rv">${grain}<h3>${l.where}</h3><div class="place">${esc(d.place)}</div><div class="addr">${esc(d.addr)}</div>
+    <a class="ibtn" href="${esc(mapUrl(d))}" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>${l.map}</a></section>` : ""}
+   ${prog ? `<section class="alt rv">${grain}<h3>${l.prog}</h3><ul class="prog">${prog}</ul></section>` : ""}
+   ${d.hosts ? `<section class="rv">${grain}${hornSvg()}<div class="kicker" style="margin-bottom:8px">${l.hosts}</div><div class="hosts">${esc(d.hosts)}</div></section>` : ""}
+   ${d.phone ? `<section class="alt rv rsvp">${grain}<h3>${l.rsvp}</h3><input id="gname" placeholder="${l.your}" autocomplete="name" value="${esc(guest)}">
+    <div class="two"><button class="ibtn" data-rsvp="1">${l.yes}</button><button class="ibtn line" data-rsvp="0">${l.no}</button></div></section>` : ""}
+   <section class="rv" style="padding-bottom:20px">${grain}${roseSvg("c", dark)}<div class="names foil" style="font-size:44px">${l.wait}</div></section>
+   <div class="made"><a href="${SITE}?src=inv" target="_blank" rel="noopener">mushel.asia</a> — ${l.made}</div>
+   ${d.music ? `<button class="mus" id="mus" aria-label="music"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg></button><audio id="aud" src="music/${esc(d.music)}.mp3" loop preload="none"></audio>` : ""}
+  </div>`;
+}
+
+let cdTimer;
+function tickCd(root) {
+  clearInterval(cdTimer);
+  const el = $("[data-cd]", root); if (!el) return;
+  const t = +el.dataset.cd, b = el.querySelectorAll("b");
+  const f = () => { const s = Math.max(0, Math.floor((t - Date.now()) / 1000)); [Math.floor(s / 86400), Math.floor(s % 86400 / 3600), Math.floor(s % 3600 / 60), s % 60].forEach((x, i) => b[i].textContent = x); };
+  f(); cdTimer = setInterval(f, 1000);
+}
+function dust(cv) { // slow golden motes over the cover
+  if (!cv || matchMedia("(prefers-reduced-motion:reduce)").matches) return;
+  const c = cv.getContext("2d"), dpr = Math.min(2, devicePixelRatio || 1); let W, H;
+  const fit = () => { W = cv.clientWidth; H = cv.clientHeight; cv.width = W * dpr; cv.height = H * dpr; c.setTransform(dpr, 0, 0, dpr, 0, 0); }; fit(); addEventListener("resize", fit);
+  const P = Array.from({ length: 46 }, () => ({ x: Math.random(), y: Math.random(), r: .6 + Math.random() * 1.8, v: .00015 + Math.random() * .0004, a: Math.random() * 6.28 }));
+  (function f() { c.clearRect(0, 0, W, H); for (const p of P) { p.y -= p.v; p.a += .02; if (p.y < -.02) p.y = 1.02; const al = .35 + .35 * Math.sin(p.a);
+    c.beginPath(); c.arc(p.x * W + Math.sin(p.a) * 6, p.y * H, p.r, 0, 6.28); c.fillStyle = `rgba(232,196,120,${al})`; c.fill(); } requestAnimationFrame(f); })();
+}
+function wireInv(root, d) {
+  tickCd(root);
+  const aud = $("#aud", root), mus = $("#mus", root);
+  const play = (on) => { if (!aud) return; if (on) aud.play().then(() => mus.classList.add("on")).catch(() => {}); else { aud.pause(); mus.classList.remove("on"); } };
+  mus && (mus.onclick = () => play(aud.paused));
+  const env = $("#env", root);
+  if (env) { document.body.style.overflow = "hidden"; $("#seal", env).onclick = () => { play(true); env.classList.add("open"); setTimeout(() => env.classList.add("gone"), 900); setTimeout(() => { document.body.style.overflow = ""; env.remove(); }, 1900); }; }
+  root.querySelectorAll("[data-rsvp]").forEach((b) => b.onclick = () => {
+    const n = ($("#gname", root).value || "").trim(); if (!n) { $("#gname", root).focus(); return; }
+    const l = L[d.lang], msg = b.dataset.rsvp === "1" ? l.msgYes(n, titleOf(d)) : l.msgNo(n, titleOf(d));
+    window.open(`https://wa.me/${d.phone.replace(/\D/g, "")}?text=${encodeURIComponent(msg)}`, "_blank");
+  });
+  if (!root.querySelector(".inv.inbox")) {
+    dust($("canvas.dust", root));
+    const io = new IntersectionObserver((es) => es.forEach((e) => e.isIntersecting && (e.target.classList.add("in"), io.unobserve(e.target))), { threshold: .15 });
+    root.querySelectorAll(".rv").forEach((x) => io.observe(x));
+  }
+}
+
+/* ---------- viewer: ?i=<id>[&to=Name] or ?demo=<type> ---------- */
+const DEMOS = { qyz: { n1: "Айгерім", theme: "gul", prog: "17:00 — Қонақтарды қарсы алу\n18:00 — Беташар\n19:00 — Салтанатты бөлім\n22:00 — Той торты" },
+  sundet: { n1: "Әлихан", theme: "kok", prog: "" }, tusau: { n1: "Інжу", theme: "aq", prog: "" }, besik: { n1: "Нұрасыл", theme: "aq", prog: "" },
+  merey: { n1: "Сәуле Қайратқызы", age: "60", theme: "qyzyl", prog: "" } };
+async function viewer(id, guest) {
+  const app = $("#app");
+  let d, paid = true;
+  if (id.startsWith("demo:")) { const k = id.slice(5); d = { ...SAMPLE, ...(TYPES[k] ? { type: k } : {}), ...(DEMOS[k] || {}) }; if (k === "altyn") d.theme = "altyn"; }
+  else {
+    app.innerHTML = `<div style="min-height:100vh;display:flex;align-items:center;justify-content:center;font:italic 300 36px var(--script);color:#B8893A">Шақыру…</div>`;
+    try { const r = await fetch(API + "/inv/" + encodeURIComponent(id)); if (!r.ok) throw 0; const j = await r.json(); d = j.data; paid = j.paid; }
+    catch { app.innerHTML = `<div style="min-height:100vh;display:flex;flex-direction:column;gap:16px;align-items:center;justify-content:center;padding:16px;text-align:center"><h2>Шақыру табылмады · Приглашение не найдено</h2><a class="btn main" href="${SITE}">mushel.asia</a></div>`; return; }
+  }
+  document.title = `${titleOf(d)} — ${TYPES[d.type].two ? d.n1 + " & " + d.n2 : d.n1}`;
+  const bg = THEMES[d.theme]?.c || "#F4EEE3";
+  document.querySelector('meta[name="theme-color"]').content = bg; document.body.style.background = bg;
+  app.innerHTML = invHTML(d, { draft: !paid, guest });
+  wireInv(app, d);
+  hit(id.startsWith("demo:") ? "demo" : "inv_open");
+}
+
+/* ---------- builder ---------- */
+let UI = store.get("toi_ui", "kz");
+const T = (kz, ru) => (UI === "kz" ? kz : ru);
+let D = { ...SAMPLE, ...store.get("toi_draft", {}) };
+if (!THEMES[D.theme]) D.theme = "aq";
+if (D.music && !MUSIC[D.music]) D.music = "s1";
+let MINE = store.get("toi_mine", null); // {id, token, paid}
+
+function builder() {
+  document.documentElement.lang = UI === "kz" ? "kk" : "ru";
+  const k = UI === "kz" ? "kz" : "ru";
+  const typeChips = Object.entries(TYPES).map(([id, v]) => `<button class="chip" data-type="${id}" aria-pressed="${D.type === id}">${v[k]}</button>`).join("");
+  const themeBtns = Object.entries(THEMES).map(([id, v]) => `<button class="th" data-theme="${id}" aria-pressed="${D.theme === id}"><span class="inv" data-theme="${id}" style="background:${v.c};min-height:0"><svg class="${DARK[id] ? "goldline" : "relief"}" viewBox="0 0 200 200"><use href="#rose"/></svg></span><em>${v[k]}</em></button>`).join("");
+  const t = TYPES[D.type];
+  $("#app").innerHTML = `
+  <div class="wrap">
+   <header class="top"><a class="logo" href="./">${hornSvg("goldline")}<span>Шақыру</span></a>
+    <button class="lang" id="ui">${UI === "kz" ? "РУС" : "ҚАЗ"}</button></header>
+   <div class="hero">
+    <div>
+     <h1>${T("Тойға <em>шақыру</em> — 5 минутта", "Приглашение на <em>той</em> — за 5 минут")}</h1>
+     <p class="lead">${T("Қонақ конвертті ашады — домбыра әуені ойнайды, есімдер алтынмен жазылған. Кері санақ, күнтізбе, 2GIS картасы, бағдарлама және әр қонаққа жеке сілтеме: «Құрметті Асқар аға!»",
+       "Гость открывает конверт — звучит домбра, имена написаны золотом. Обратный отсчёт, календарь, карта 2GIS, программа и личная ссылка для каждого гостя: «Құрметті Асқар аға!»")}</p>
+     <a class="btn main" href="#make">${T("Шақыру жасау", "Создать приглашение")}</a>
+     <div class="ticks"><span>${T(`Акция ${PROMO_END} дейін: ${PRICE} ₸ орнына ${OLD.toLocaleString("ru")} ₸`, `Акция до ${PROMO_END}: ${PRICE} ₸ вместо ${OLD.toLocaleString("ru")} ₸`)}</span><span>${T("Тіркеусіз", "Без регистрации")}</span><span>${T("Kaspi арқылы төлем", "Оплата через Kaspi")}</span><span>${T("Қазақша және орысша", "На казахском и русском")}</span><span>${T("Кейін тегін өзгертесіз", "Правки бесплатно")}</span></div>
+     <div class="demos">${T("Үлгілер:", "Примеры:")} ${Object.entries(TYPES).map(([id, v]) => `<a href="?demo=${id}" target="_blank">${v[k]}</a>`).join(" · ")}</div>
+    </div>
+    <div class="phone"><iframe src="?demo=uylenu" title="demo" loading="lazy"></iframe></div>
+   </div>
+  </div>
+  <section class="band"><div class="wrap"><div class="feat">
+   <div><b>${T("Конверт", "Конверт")}</b>${T("Мөрді басқанда ашылады, әуен қосылады.", "Открывается по нажатию на печать, включается музыка.")}</div>
+   <div><b>${T("Жеке сілтеме", "Личная ссылка")}</b>${T("Әр қонақтың атымен — «Құрметті Сәуле апа!»", "С именем каждого гостя — «Құрметті Сәуле апа!»")}</div>
+   <div><b>${T("Ою-өрнек", "Казахский орнамент")}</b>${T("Қошқар мүйіз, алтын әріптер, 5 дизайн.", "Қошқар мүйіз, золотое тиснение, 5 дизайнов.")}</div>
+   <div><b>${T("Жауаптар", "Ответы гостей")}</b>${T("«Келемін» батырмасы — тікелей сіздің WhatsApp-қа.", "Кнопка «Приду» — прямо в ваш WhatsApp.")}</div>
+  </div></div></section>
+  <section class="band" id="make"><div class="wrap">
+   <h2>${T("Шақыруыңызды жасаңыз", "Создайте приглашение")}</h2><p class="sub">${T("Өзгерістер телефонда бірден көрінеді.", "Изменения сразу видны на телефоне.")}</p>
+   <div class="builder">
+    <div>
+     <div class="card"><h3><i>01</i>${T("Той түрі", "Вид тоя")}</h3><div class="chips">${typeChips}</div></div>
+     <div class="card"><h3><i>02</i>${T("Дизайн және тіл", "Дизайн и язык")}</h3><div class="themes">${themeBtns}</div>
+      <label>${T("Шақыру тілі", "Язык приглашения")}<select data-k="lang"><option value="kz">Қазақша</option><option value="ru">Русский</option></select></label></div>
+     <div class="card"><h3><i>03</i>${T("Есімдер", "Имена")}</h3>
+      <div class="${t.two || t.age ? "row2" : ""}"><label>${t.two ? T("Күйеу жігіт", "Жених") : T("Есімі", "Имя")}<input data-k="n1" maxlength="40"></label>
+      ${t.two ? `<label>${T("Қалыңдық", "Невеста")}<input data-k="n2" maxlength="40"></label>` : ""}${t.age ? `<label>${T("Жасы", "Возраст")}<input data-k="age" inputmode="numeric" maxlength="3"></label>` : ""}</div></div>
+     <div class="card"><h3><i>04</i>${T("Күні мен уақыты", "Дата и время")}</h3><div class="row2">
+      <label>${T("Күні", "Дата")}<input type="date" data-k="date"></label><label>${T("Уақыты", "Время")}<input type="time" data-k="time"></label></div></div>
+     <div class="card"><h3><i>05</i>${T("Мекенжай", "Место")}</h3>
+      <label>${T("Мейрамхана / орын", "Ресторан / место")}<input data-k="place" maxlength="80"></label>
+      <label>${T("Мекенжайы", "Адрес")}<input data-k="addr" maxlength="120"></label>
+      <label>${T("2GIS сілтемесі (міндетті емес)", "Ссылка 2GIS (необязательно)")}<input data-k="map" inputmode="url" placeholder="https://2gis.kz/..."></label>
+      <p class="hint">${T("Сілтеме болмаса, мекенжай бойынша 2GIS ашылады.", "Без ссылки откроется поиск 2GIS по адресу.")}</p></div>
+     <div class="card"><h3><i>06</i>${T("Мәтін мен бағдарлама", "Текст и программа")}</h3>
+      <label>${T("Шақыру мәтіні", "Текст приглашения")}<textarea data-k="text" maxlength="700" placeholder="${esc(GREET[D.lang][D.type])}"></textarea></label>
+      <p class="hint">${T("Бос қалдырсаңыз, дайын мәтін қойылады.", "Оставьте пустым — подставим готовый текст.")}</p>
+      <label>${T("Бағдарлама (әр жол — уақыт және іс-шара)", "Программа (каждая строка — время и событие)")}<textarea data-k="prog" maxlength="600"></textarea></label>
+      <p class="hint">${T("Белгіше сөзге қарай өзі таңдалады: беташар, торт, би…", "Иконка подбирается по слову: беташар, торт, танцы…")}</p></div>
+     <div class="card"><h3><i>07</i>${T("Той иелері және жауаптар", "Хозяева и ответы гостей")}</h3>
+      <label>${T("Той иелері", "Хозяева тоя")}<textarea data-k="hosts" maxlength="200" style="min-height:64px"></textarea></label>
+      <label>${T("WhatsApp нөмірі — қонақтардың жауабы осында келеді", "Номер WhatsApp — сюда придут ответы гостей")}<input data-k="phone" inputmode="tel" placeholder="+7 7__ ___ __ __"></label></div>
+     <div class="card"><h3><i>08</i>${T("Фото мен әуен", "Фото и музыка")}</h3>
+      <label>${T("Фото (міндетті емес)", "Фото (необязательно)")}<input type="file" accept="image/*" id="photo"></label>
+      ${D.photo ? `<button class="chip" id="nophoto" style="margin-top:8px">${T("Фотоны алып тастау", "Убрать фото")}</button>` : ""}
+      <label>${T("Әуен", "Музыка")}<select data-k="music"><option value="">${T("Әуенсіз", "Без музыки")}</option>${Object.entries(MUSIC).map(([id, v]) => `<option value="${id}">${v[k]}</option>`).join("")}</select></label>
+      <audio id="mprev" preload="none"></audio><button class="chip" id="listen" style="margin-top:8px">▶ ${T("Тыңдау", "Прослушать")}</button></div>
+    </div>
+    <div class="side">
+     <button class="btn ghost mob-prev" id="mobPrev">${T("Телефонда қалай көрінеді?", "Как выглядит на телефоне?")}</button>
+     <div class="phone" style="margin-bottom:16px"><div class="screen" id="prev"></div></div>
+     <div class="paybar">
+      ${MINE && MINE.paid ? `<div style="font-size:15px">${T("Шақыруыңыз дайын ✓", "Ваше приглашение готово ✓")}</div>
+        <button class="btn" id="save">${T("Өзгерістерді сақтау", "Сохранить изменения")}</button>
+        <button class="btn" id="showLink" style="background:transparent;color:#F6EBD2;border:1px solid rgba(246,235,210,.4)">${T("Сілтемелер", "Ссылки")}</button>`
+      : `<div style="display:inline-block;background:#E9C77E;color:#1d160b;font:700 11px var(--sans);letter-spacing:.08em;padding:4px 10px;border-radius:99px;margin-bottom:10px">${T("АКЦИЯ", "АКЦИЯ")} −${Math.round((1 - PRICE / OLD) * 100)}% · ${T(PROMO_END + " дейін", "до " + PROMO_END)}</div><div class="price">${PRICE.toLocaleString("ru")} ₸<s>${OLD.toLocaleString("ru")} ₸</s></div>
+        <button class="btn" id="buy">${T("Сілтеме алу", "Получить ссылку")}</button>
+        <small>${T("Kaspi арқылы бір реттік төлем. Сілтеме бірден ашылады, өзгерту тегін.", "Разовая оплата через Kaspi. Ссылка откроется сразу, правки бесплатно.")}</small>`}
+      <p class="err" id="err" role="status"></p>
+     </div>
+    </div>
+   </div></div></section>
+  <section class="band"><div class="wrap">
+   <h2>${T("Қалай жұмыс істейді", "Как это работает")}</h2><p class="sub">${T("Дизайнер күтудің қажеті жоқ.", "Без ожидания дизайнера.")}</p>
+   <div class="steps3"><div><b>1</b>${T("Той түрін таңдап, есімдерді, күнін, мекенжайды жазасыз.", "Выбираете вид тоя, вписываете имена, дату и адрес.")}</div>
+    <div><b>2</b>${T("Kaspi арқылы төлейсіз — сілтеме бірден дайын.", "Оплачиваете через Kaspi — ссылка готова сразу.")}</div>
+    <div><b>3</b>${T("Әр қонаққа атымен жеке сілтеме жібересіз, жауаптар WhatsApp-қа келеді.", "Отправляете гостям личные ссылки с именем, ответы приходят в WhatsApp.")}</div></div>
+  </div></section>
+  <section class="band faq"><div class="wrap">
+   <h2>${T("Сұрақтар", "Вопросы")}</h2>
+   <details><summary>${T("Төлегеннен кейін өзгертуге бола ма?", "Можно ли изменить после оплаты?")}</summary><p>${T("Иә. Осы құрылғыдан сайтқа кіріп, өзгертіп, «Сақтау» басасыз — сілтеме сол күйі қалады.", "Да. Откройте сайт с этого же устройства, измените и нажмите «Сохранить» — ссылка останется прежней.")}</p></details>
+   <details><summary>${T("Жеке сілтеме дегеніміз не?", "Что такое личная ссылка?")}</summary><p>${T("Қонақтың атын жазасыз — конверт пен мәтінде «Құрметті Асқар аға!» деп шығады. Саны шектелмейді.", "Вписываете имя гостя — на конверте и в тексте будет «Құрметті Асқар аға!». Без ограничений.")}</p></details>
+   <details><summary>${T("Шақыру қанша уақыт жұмыс істейді?", "Сколько работает приглашение?")}</summary><p>${T("Төлемнен кейін бір жылдан астам.", "Больше года после оплаты.")}</p></details>
+   <details><summary>${T("Көмек керек болса?", "Нужна помощь?")}</summary><p><a href="https://wa.me/${WA_SUPPORT}" target="_blank" rel="noopener">WhatsApp +7 778 471 45 85</a></p></details>
+  </div></section>
+  <footer><div class="wrap">ИП Doitboy · ИИН 950212350353 · ${T("Астана қ., Бараев к-сі, 18/1-243", "г. Астана, ул. Бараева, 18/1-243")} · <a href="https://wa.me/${WA_SUPPORT}">+7 778 471 45 85</a><br>
+   <a href="oplata.html">${T("Қызмет және төлем", "Услуги и оплата")}</a> · <a href="oferta.html">${T("Оферта", "Оферта")}</a> · <a href="privacy.html">${T("Құпиялылық", "Конфиденциальность")}</a></div></footer>`;
+
+  document.querySelectorAll("[data-k]").forEach((el) => { el.value = D[el.dataset.k] ?? ""; el.oninput = () => { D[el.dataset.k] = el.value; saveDraft(); preview(); hit("edit"); }; });
+  document.querySelectorAll("[data-type]").forEach((b) => b.onclick = () => { D.type = b.dataset.type; saveDraft(); builder(); $("#make").scrollIntoView(); });
+  document.querySelectorAll(".th[data-theme]").forEach((b) => b.onclick = () => { D.theme = b.dataset.theme; saveDraft(); document.querySelectorAll(".th[data-theme]").forEach((x) => x.setAttribute("aria-pressed", x === b)); preview(); });
+  $("#ui").onclick = () => { UI = UI === "kz" ? "ru" : "kz"; store.set("toi_ui", UI); builder(); };
+  $("#photo").onchange = (e) => e.target.files[0] && shrink(e.target.files[0]).then((u) => { D.photo = u; saveDraft(); builder(); $("#make").scrollIntoView(); });
+  $("#nophoto") && ($("#nophoto").onclick = () => { D.photo = ""; saveDraft(); builder(); $("#make").scrollIntoView(); });
+  $("#listen").onclick = () => { const a = $("#mprev"); if (!D.music) return; if (!a.paused) { a.pause(); return; } a.src = `music/${D.music}.mp3`; a.play().catch(() => {}); };
+  $("#mobPrev").onclick = mobilePreview;
+  $("#buy") && ($("#buy").onclick = buy);
+  $("#save") && ($("#save").onclick = save);
+  $("#showLink") && ($("#showLink").onclick = () => doneModal());
+  preview();
+}
+const saveDraft = () => store.set("toi_draft", D);
+let pvT;
+function preview() { clearTimeout(pvT); pvT = setTimeout(() => { const p = $("#prev"); if (!p) return; const y = p.scrollTop; p.innerHTML = invHTML(D, { box: true }); p.scrollTop = y; wireInv(p, D); }, 60); }
+function mobilePreview() {
+  const m = document.createElement("div"); m.className = "mprev";
+  m.innerHTML = `<button class="close">✕ ${T("Жабу", "Закрыть")}</button><div class="screen">${invHTML(D, { box: true })}</div>`;
+  document.body.appendChild(m); wireInv(m, D); $(".close", m).onclick = () => { m.remove(); preview(); };
+}
+function shrink(file) {
+  return new Promise((ok) => { const img = new Image(); img.onload = () => { const s = Math.min(1, 900 / Math.max(img.width, img.height)), c = document.createElement("canvas");
+    c.width = Math.round(img.width * s); c.height = Math.round(img.height * s); c.getContext("2d").drawImage(img, 0, 0, c.width, c.height); URL.revokeObjectURL(img.src); ok(c.toDataURL("image/jpeg", .72)); };
+    img.src = URL.createObjectURL(file); });
+}
+function check() {
+  const miss = [];
+  if (!D.n1.trim() || (TYPES[D.type].two && !D.n2.trim())) miss.push(T("есімдер", "имена"));
+  if (!D.date) miss.push(T("күні", "дата"));
+  if (!D.place.trim() && !D.addr.trim()) miss.push(T("мекенжай", "адрес"));
+  if (D.phone && D.phone.replace(/\D/g, "").length < 11) miss.push(T("WhatsApp нөмірі (11 сан)", "номер WhatsApp (11 цифр)"));
+  if (miss.length) { $("#err").textContent = T("Толтырыңыз: ", "Заполните: ") + miss.join(", "); return false; }
+  $("#err").textContent = ""; return true;
+}
+const clean = () => ({ ...D, phone: D.phone ? D.phone.replace(/\D/g, "").replace(/^8/, "7") : "" });
+async function persist() {
+  if (MINE) { const r = await fetch(`${API}/inv/${MINE.id}`, { method: "PUT", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ token: MINE.token, data: clean() }) }); if (r.ok) return; if (r.status !== 403 && r.status !== 404) throw new Error("save"); }
+  const r = await fetch(API + "/inv", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ data: clean() }) });
+  if (!r.ok) throw new Error(r.status === 413 ? "big" : "save");
+  const j = await r.json(); MINE = { id: j.id, token: j.token, paid: false }; store.set("toi_mine", MINE);
+}
+async function save() {
+  if (!check()) return; const b = $("#save"); b.disabled = true;
+  try { await persist(); $("#err").textContent = T("Сақталды ✓", "Сохранено ✓"); } catch { $("#err").textContent = T("Қате, қайталап көріңіз", "Ошибка, попробуйте ещё раз"); }
+  b.disabled = false;
+}
+const link = (to) => SITE + "i.html?i=" + MINE.id + (to ? "&to=" + encodeURIComponent(to) : "");
+let poll;
+async function buy() {
+  hit("buy_click");
+  if (!check()) return; const b = $("#buy"); b.disabled = true; $("#err").textContent = "";
+  try {
+    await persist();
+    const r = await fetch(API + "/pay", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ code: "TO-" + MINE.id.toUpperCase() }) });
+    const inv = await r.json(); if (!r.ok || !inv.url) throw new Error("pay");
+    hit("pay_qr");
+    payModal(inv);
+  } catch (e) { $("#err").textContent = e.message === "big" ? T("Фото тым үлкен, басқасын таңдаңыз", "Фото слишком большое, выберите другое") : T("Қате, қайталап көріңіз немесе WhatsApp-қа жазыңыз", "Ошибка, попробуйте ещё раз или напишите в WhatsApp"); }
+  b.disabled = false;
+}
+function modal(html) { const m = document.createElement("div"); m.className = "modal"; m.innerHTML = `<div class="box">${html}</div>`; document.body.appendChild(m); m.onclick = (e) => { if (e.target === m) { m.remove(); clearInterval(poll); } }; return m; }
+function payModal(inv) {
+  const mobile = matchMedia("(pointer:coarse)").matches;
+  const m = modal(`<h3>${PRICE.toLocaleString("ru")} ₸</h3><p class="sub" style="margin:0">${T("Kaspi арқылы төлеңіз — сілтеме осында өзі ашылады.", "Оплатите через Kaspi — ссылка откроется здесь сама.")}</p>
+    ${mobile ? "" : `<img class="qr" src="${esc(inv.img)}" alt="Kaspi QR"><p class="hint">${T("Kaspi.kz қосымшасында QR-ды сканерлеңіз", "Отсканируйте QR в приложении Kaspi.kz")}</p>`}
+    <a class="btn kaspi" href="${esc(inv.url)}" target="_blank" rel="noopener">${T("Kaspi-де төлеу", "Оплатить в Kaspi")}</a>
+    <p class="hint" id="pst" role="status">${T("Төлемді күтудеміз…", "Ждём оплату…")}</p>
+    <a class="hint" href="${link()}" target="_blank">${T("Алдын ала қарау (белгімен)", "Предпросмотр (с отметкой)")}</a>`);
+  let n = 0; clearInterval(poll);
+  poll = setInterval(async () => {
+    if (++n > 225) { clearInterval(poll); $("#pst", m).textContent = T("Уақыт бітті. Төлеген болсаңыз, WhatsApp-қа жазыңыз.", "Время вышло. Если оплатили — напишите в WhatsApp."); return; }
+    try { const s = await (await fetch(API + "/status?id=" + inv.id)).json();
+      if (s.paid) { hit("paid"); clearInterval(poll); MINE.paid = true; store.set("toi_mine", MINE); m.remove(); builder(); doneModal(); } } catch {}
+  }, 4000);
+}
+function doneModal() {
+  const share = (to) => `${to ? T(`Құрметті ${to}! `, `Дорогой(ая) ${to}! `) : ""}${T("Сізді тойымызға шақырамыз!", "Приглашаем вас на наш той!")} ${link(to)}`;
+  const m = modal(`<h3>${T("Шақыру дайын!", "Приглашение готово!")}</h3><p class="sub" style="margin:0">${T("Жалпы сілтеме — барлық қонаққа:", "Общая ссылка — для всех гостей:")}</p>
+    <div class="link"><input readonly value="${link()}" id="lnk"><button class="btn ghost" id="cp" style="min-height:0;padding:10px 14px;width:auto;margin:0;flex:none">${T("Көшіру", "Копировать")}</button></div>
+    <a class="btn main" href="https://wa.me/?text=${encodeURIComponent(share(""))}" target="_blank" rel="noopener">${T("WhatsApp-та жіберу", "Отправить в WhatsApp")}</a>
+    <hr><p class="sub" style="margin:8px 0 0">${T("Жеке сілтеме — қонақтың атымен:", "Личная ссылка — с именем гостя:")}</p>
+    <input id="gto" placeholder="${T("мысалы: Асқар аға", "например: Асқар аға")}" maxlength="40">
+    <a class="btn ghost" id="gsend" href="#" target="_blank" rel="noopener">${T("Жеке сілтемені жіберу", "Отправить личную ссылку")}</a>
+    <a class="btn ghost" href="${link()}" target="_blank" rel="noopener">${T("Шақыруды ашу", "Открыть приглашение")}</a>
+    <p class="hint">${T("Сілтемені сақтап қойыңыз. Өзгерту үшін осы құрылғыдан сайтқа кіріңіз.", "Сохраните ссылку. Чтобы изменить — зайдите на сайт с этого устройства.")}</p>`);
+  $("#cp", m).onclick = () => { const i = $("#lnk", m); i.select(); navigator.clipboard?.writeText(i.value); $("#cp", m).textContent = "✓"; };
+  const g = $("#gto", m), gs = $("#gsend", m);
+  const upd = () => { gs.href = "https://wa.me/?text=" + encodeURIComponent(share(g.value.trim())); };
+  g.oninput = upd; upd();
+}
+
+/* ---------- boot ---------- */
+(() => {
+  const q = new URLSearchParams(location.search);
+  const guest = (q.get("to") || "").slice(0, 40);
+  if (q.get("i")) viewer(q.get("i").toLowerCase().replace(/[^a-z0-9]/g, "").slice(0, 6), guest);
+  else if (q.get("demo")) viewer("demo:" + q.get("demo"), guest);
+  else if (location.hash === "#stats") stats();
+  else { builder(); hit("visit"); }
+})();
+async function stats() { // owner view: www.mushel.asia/#stats
+  const d = await (await fetch(API + "/stats?days=30")).json(), ev = ["visit", "demo", "edit", "buy_click", "pay_qr", "paid", "inv_open"];
+  const rows = Object.entries(d).flatMap(([day, srcs]) => Object.entries(srcs).map(([src, c]) => `<tr><td>${day}</td><td>${esc(src)}</td>${ev.map((e) => `<td>${c[e] || ""}</td>`).join("")}</tr>`)).join("");
+  $("#app").innerHTML = `<div class="wrap" style="padding:24px 16px"><h2>Статистика mushel.asia</h2><p class="sub">visit — зашли на сайт · demo — смотрели пример · edit — начали заполнять · buy_click — нажали «Сілтеме алу» · pay_qr — открылся Kaspi QR · paid — оплатили · inv_open — гости открыли приглашения</p>
+   <div style="overflow:auto"><table style="border-collapse:collapse;width:100%;font-size:14px"><tr>${["день", "источник", ...ev].map((h) => `<th style="text-align:left;padding:6px;border-bottom:1px solid var(--ui-line)">${h}</th>`).join("")}</tr>${rows.replace(/<td>/g, '<td style="padding:6px;border-bottom:1px solid var(--ui-line)">')}</table></div></div>`;
+}
+</script>
+</body>
+</html>
